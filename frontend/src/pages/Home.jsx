@@ -12,8 +12,8 @@ import ImageSection from '../components/ui/ImageSection';
 const stats = [
   { value: '100+', label: 'Clients Served', icon: Users },
   { value: '10+', label: 'Years Experience', icon: Award },
-  { value: 'Compliance-Focused', label: 'Advisory', icon: CheckCircle2 },
-  { value: 'Transparent', label: 'Pricing', icon: TrendingUp },
+  { value: 'Ethics', label: 'Driven Advisory', icon: CheckCircle2 },
+  { value: 'Clear', label: 'Transparent Pricing', icon: TrendingUp },
 ];
 
 const services = [
@@ -256,7 +256,7 @@ export default function Home() {
               <AnimatedSection key={label} variant="scaleUp" delay={i * 0.1}>
                 <div className="text-center">
                   <Icon size={28} className="text-white/70 mx-auto mb-2" />
-                  <div className="text-white font-heading font-bold text-3xl md:text-4xl">{value}</div>
+                  <div className="text-white font-heading font-bold text-2xl md:text-3xl leading-tight">{value}</div>
                   <div className="text-green-100 text-sm mt-1">{label}</div>
                 </div>
               </AnimatedSection>
