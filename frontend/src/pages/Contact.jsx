@@ -138,7 +138,7 @@ export default function Contact() {
                           value={form.phone}
                           onChange={handleChange}
                           className="input"
-                          placeholder="+234 706 219 0613"
+                          placeholder="+234 901 028 7560"
                         />
                       </div>
                       <div>
@@ -192,7 +192,7 @@ export default function Contact() {
                 <div className="space-y-5 mb-8">
                   {[
                     { icon: Mail, label: 'Email', value: 'taxontime.com.ng@gmail.com', href: 'mailto:taxontime.com.ng@gmail.com' },
-                    { icon: Phone, label: 'Phone / WhatsApp', value: '+234 706 219 0613', href: 'tel:+2347062190613' },
+                    { icon: Phone, label: 'Phone / WhatsApp', value: '+234 901 028 7560', href: 'tel:+2349010287560' },
                     { icon: MapPin, label: 'Location', value: 'Nigeria', href: null },
                     { icon: Clock, label: 'Response Time', value: 'Within 24–48 hours', href: null },
                   ].map(({ icon: Icon, label, value, href }) => (
@@ -257,5 +257,6 @@ export default function Contact() {
     </>
   );
 }
+
 
 
